@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>About Myself</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            margin-bottom: 20px;
+        }
+        a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #0056b3;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+            max-width: 600px;
+            margin: 10px auto;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="{% url 'pages:about_myself' %}">About myself</a>
+        <a href="{% url 'pages:about_my_hobby' %}">About my hobby</a>
+        <a href="{% url 'pages:about_my_teacher' %}">About my teacher</a>
+    </header>
+
+    <h1>About Myself</h1>
+    <img src="https://via.placeholder.com/300x200" alt="My Photo">
+    <p>Assalomu alekum, sahifamga shunchali qiziqib kiribsiz gapyu rahmat ✋😁</p>
+    <p>O‘zim haqimda biroz ma’lumot ulashmoqchiman, ismim Muhammaddiyor, TDTU 3-kurs talabasiman, hozirda Python backend kursini o‘rganmoqdaman.
+       Yaqin bir necha oydan keyin xalqqa manfaat beruvchi bir foydali prayektni amalga oshirmoqchiman.</p>
+    <p>Hobbylarimni <strong>About my hobby</strong> fayliga yozgandim, o'tib ko'ring.</p>
+</body>
+</html>

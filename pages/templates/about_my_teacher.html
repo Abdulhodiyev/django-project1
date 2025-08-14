@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>About My Teacher</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0fff4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            margin-bottom: 20px;
+        }
+        a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #388e3c;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #2e7d32;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+            max-width: 600px;
+            margin: 10px auto;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="{% url 'pages:about_myself' %}">About myself</a>
+        <a href="{% url 'pages:about_my_hobby' %}">About my hobby</a>
+        <a href="{% url 'pages:about_my_teacher' %}">About my teacher</a>
+    </header>
+
+    <h1>About My Teacher</h1>
+    <img src="https://via.placeholder.com/300x200" alt="Teacher">
+    <p>Ustozim juda kuchli va tajribasi ancha yuqori bo‘lgan inson.</p>
+    <p>Menga dars o‘tish paytida qandaydir prayekt boshlasa struktura bilan akkuratniy, chiroyli qib fayllarga bo‘lib o‘rgatish uslublari juda yoqadi.</p>
+    <p>Shunchaki Best teacher forever!</p>
+</body>
+</html>

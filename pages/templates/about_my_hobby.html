@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>About My Hobby</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf0;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            margin-bottom: 20px;
+        }
+        a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #ff5722;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #e64a19;
+        }
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+            max-width: 600px;
+            margin: 10px auto;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="{% url 'pages:about_myself' %}">About myself</a>
+        <a href="{% url 'pages:about_my_hobby' %}">About my hobby</a>
+        <a href="{% url 'pages:about_my_teacher' %}">About my teacher</a>
+    </header>
+
+    <h1>About My Hobby</h1>
+    <img src="https://via.placeholder.com/300x200" alt="Football">
+    <p>Xop, meni asosiy hobbiyim bu futbol, ya’ni tomosha qilish va o‘ynash, albatta.</p>
+    <p>O‘zim yosh paytimdanoq Ispaniya La Ligasidagi Kataloniyaning <strong>Barselona</strong> klubi muxlisi bo‘lganman,
+       sababi ularning maydondagi go‘zal o‘yinlarini kuzatish juda ham yoqadi.</p>
+    <p>Karochchi ashi gap, obbo Barsayeee ✋😁</p>
+    <p>Ustoz hafa bo'mess endi, biz barsachimiz, siz haqizda <strong>About my teacher</strong> ga yozgandim.</p>
+</body>
+</html>
